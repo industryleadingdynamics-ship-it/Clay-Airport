@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Clay Airport | A miniature flyby</title><meta name="description" content="An 84-second side-scrolling diorama of a busy clay airport."><link rel="stylesheet" href="style.css">
+<script defer src="scene.js"></script><script defer src="assets.js"></script><script defer src="viewer.js"></script>
+</head><body><main>
+<header><div><p class="kicker">TRUCK LORD · MINIATURE WORLDS</p><h1>Clay Airport</h1><p class="deck">A little airfield at the foot of the mountains.</p></div><span class="tag">01 / DIORAMA</span></header>
+<section aria-label="Clay Airport flyby">
+<div class="screen"><canvas id="view" width="1120" height="630" role="img" aria-label="A clay airplane flies over a mountain airport with moving clouds and baggage tugs."></canvas></div>
+<div class="controls"><button id="play" disabled>Play</button><label class="seek"><span class="sr">Flyby position</span><input id="seek" type="range" min="0" max="84" step="0.01" value="0"></label><output id="time" for="seek">00:00 / 01:24</output><button id="full">Full screen</button></div>
+</section><p id="notice" role="status">Loading the airfield…</p>
+<footer><div><a href="clay-airport.scene.json" download>Download scene JSON</a><label class="upload" for="open">Open local scene</label><input class="sr" id="open" type="file" accept=".json,application/json"><button id="reset" hidden>Back to Clay Airport</button></div><p>Handmade clay look. Side-scrolling parallax. No editor required.</p></footer>
+</main></body></html>
