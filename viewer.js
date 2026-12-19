@@ -5,7 +5,9 @@ const images=Object.create(null);
 let scene=baseScene,seconds=0,playing=false,last=null,frame=0,ready=false;
 function sprite(img,layer,x,flip=false,width=layer.w){
   const art=artwork[layer.asset];
- const mirrored=flip!==Boolean(art.flip);
+ // The staircar artwork faces right. Positive travel moves left on screen.
+ const motionFlip=layer.asset==='staircar'&&layer.travel>0;
+ const mirrored=Boolean(flip)!==(Boolean(art.flip)!==motionFlip);
  const y=layer.y+(art.bob&&layer.repeat==='single'?6*Math.sin(2*Math.PI*10*(seconds%scene.length)/scene.length):0);
  function paint(left){
   if(!art.crop){ctx.drawImage(img,left,y,width,layer.h);return;}
